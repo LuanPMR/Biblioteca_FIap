@@ -1,0 +1,238 @@
+C:\Users\helll\RiderProjects\Biblioteca Fiap\Biblioteca WebAPI\bin\Debug\net10.0\appsettings.Development.json
+C:\Users\helll\RiderProjects\Biblioteca Fiap\Biblioteca WebAPI\bin\Debug\net10.0\appsettings.json
+C:\Users\helll\RiderProjects\Biblioteca Fiap\Biblioteca WebAPI\bin\Debug\net10.0\Biblioteca WebAPI.staticwebassets.endpoints.json
+C:\Users\helll\RiderProjects\Biblioteca Fiap\Biblioteca WebAPI\bin\Debug\net10.0\Biblioteca WebAPI.exe
+C:\Users\helll\RiderProjects\Biblioteca Fiap\Biblioteca WebAPI\bin\Debug\net10.0\Biblioteca WebAPI.deps.json
+C:\Users\helll\RiderProjects\Biblioteca Fiap\Biblioteca WebAPI\bin\Debug\net10.0\Biblioteca WebAPI.runtimeconfig.json
+C:\Users\helll\RiderProjects\Biblioteca Fiap\Biblioteca WebAPI\bin\Debug\net10.0\Biblioteca WebAPI.dll
+C:\Users\helll\RiderProjects\Biblioteca Fiap\Biblioteca WebAPI\bin\Debug\net10.0\Biblioteca WebAPI.pdb
+C:\Users\helll\RiderProjects\Biblioteca Fiap\Biblioteca WebAPI\bin\Debug\net10.0\Microsoft.AspNetCore.OpenApi.dll
+C:\Users\helll\RiderProjects\Biblioteca Fiap\Biblioteca WebAPI\bin\Debug\net10.0\Microsoft.OpenApi.dll
+C:\Users\helll\RiderProjects\Biblioteca Fiap\Biblioteca WebAPI\obj\Debug\net10.0\Biblioteca WebAPI.csproj.AssemblyReference.cache
+C:\Users\helll\RiderProjects\Biblioteca Fiap\Biblioteca WebAPI\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\helll\RiderProjects\Biblioteca Fiap\Biblioteca WebAPI\obj\Debug\net10.0\Biblioteca WebAPI.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\helll\RiderProjects\Biblioteca Fiap\Biblioteca WebAPI\obj\Debug\net10.0\Biblioteca WebAPI.AssemblyInfoInputs.cache
+C:\Users\helll\RiderProjects\Biblioteca Fiap\Biblioteca WebAPI\obj\Debug\net10.0\Biblioteca WebAPI.AssemblyInfo.cs
+C:\Users\helll\RiderProjects\Biblioteca Fiap\Biblioteca WebAPI\obj\Debug\net10.0\Biblioteca WebAPI.csproj.CoreCompileInputs.cache
+C:\Users\helll\RiderProjects\Biblioteca Fiap\Biblioteca WebAPI\obj\Debug\net10.0\Biblioteca WebAPI.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\helll\RiderProjects\Biblioteca Fiap\Biblioteca WebAPI\obj\Debug\net10.0\Biblioteca WebAPI.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\helll\RiderProjects\Biblioteca Fiap\Biblioteca WebAPI\obj\Debug\net10.0\rjimswa.dswa.cache.json
+C:\Users\helll\RiderProjects\Biblioteca Fiap\Biblioteca WebAPI\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+C:\Users\helll\RiderProjects\Biblioteca Fiap\Biblioteca WebAPI\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+C:\Users\helll\RiderProjects\Biblioteca Fiap\Biblioteca WebAPI\obj\Debug\net10.0\scopedcss\bundle\Biblioteca WebAPI.styles.css
+C:\Users\helll\RiderProjects\Biblioteca Fiap\Biblioteca WebAPI\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\helll\RiderProjects\Biblioteca Fiap\Biblioteca WebAPI\obj\Debug\net10.0\staticwebassets.build.json.cache
+C:\Users\helll\RiderProjects\Biblioteca Fiap\Biblioteca WebAPI\obj\Debug\net10.0\staticwebassets.development.json
+C:\Users\helll\RiderProjects\Biblioteca Fiap\Biblioteca WebAPI\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+C:\Users\helll\RiderProjects\Biblioteca Fiap\Biblioteca WebAPI\obj\Debug\net10.0\swae.build.ex.cache
+C:\Users\helll\RiderProjects\Biblioteca Fiap\Biblioteca WebAPI\obj\Debug\net10.0\Bibliote.5A7491BC.Up2Date
+C:\Users\helll\RiderProjects\Biblioteca Fiap\Biblioteca WebAPI\obj\Debug\net10.0\Biblioteca WebAPI.dll
+C:\Users\helll\RiderProjects\Biblioteca Fiap\Biblioteca WebAPI\obj\Debug\net10.0\refint\Biblioteca WebAPI.dll
+C:\Users\helll\RiderProjects\Biblioteca Fiap\Biblioteca WebAPI\obj\Debug\net10.0\Biblioteca WebAPI.pdb
+C:\Users\helll\RiderProjects\Biblioteca Fiap\Biblioteca WebAPI\obj\Debug\net10.0\Biblioteca WebAPI.genruntimeconfig.cache
+C:\Users\helll\RiderProjects\Biblioteca Fiap\Biblioteca WebAPI\obj\Debug\net10.0\ref\Biblioteca WebAPI.dll
+C:\Users\helll\RiderProjects\CP Advanced Business Development with .NET\src\Biblioteca Fiap\Biblioteca WebAPI\bin\Debug\net10.0\appsettings.Development.json
+C:\Users\helll\RiderProjects\CP Advanced Business Development with .NET\src\Biblioteca Fiap\Biblioteca WebAPI\bin\Debug\net10.0\Biblioteca WebAPI.staticwebassets.endpoints.json
+C:\Users\helll\RiderProjects\CP Advanced Business Development with .NET\src\Biblioteca Fiap\Biblioteca WebAPI\bin\Debug\net10.0\appsettings.json
+C:\Users\helll\RiderProjects\CP Advanced Business Development with .NET\src\Biblioteca Fiap\Biblioteca WebAPI\bin\Debug\net10.0\Biblioteca WebAPI.exe
+C:\Users\helll\RiderProjects\CP Advanced Business Development with .NET\src\Biblioteca Fiap\Biblioteca WebAPI\bin\Debug\net10.0\Biblioteca WebAPI.deps.json
+C:\Users\helll\RiderProjects\CP Advanced Business Development with .NET\src\Biblioteca Fiap\Biblioteca WebAPI\bin\Debug\net10.0\Biblioteca WebAPI.runtimeconfig.json
+C:\Users\helll\RiderProjects\CP Advanced Business Development with .NET\src\Biblioteca Fiap\Biblioteca WebAPI\bin\Debug\net10.0\Biblioteca WebAPI.dll
+C:\Users\helll\RiderProjects\CP Advanced Business Development with .NET\src\Biblioteca Fiap\Biblioteca WebAPI\bin\Debug\net10.0\Biblioteca WebAPI.pdb
+C:\Users\helll\RiderProjects\CP Advanced Business Development with .NET\src\Biblioteca Fiap\Biblioteca WebAPI\bin\Debug\net10.0\Microsoft.AspNetCore.OpenApi.dll
+C:\Users\helll\RiderProjects\CP Advanced Business Development with .NET\src\Biblioteca Fiap\Biblioteca WebAPI\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\helll\RiderProjects\CP Advanced Business Development with .NET\src\Biblioteca Fiap\Biblioteca WebAPI\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\helll\RiderProjects\CP Advanced Business Development with .NET\src\Biblioteca Fiap\Biblioteca WebAPI\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\helll\RiderProjects\CP Advanced Business Development with .NET\src\Biblioteca Fiap\Biblioteca WebAPI\bin\Debug\net10.0\Microsoft.OpenApi.dll
+C:\Users\helll\RiderProjects\CP Advanced Business Development with .NET\src\Biblioteca Fiap\Biblioteca WebAPI\bin\Debug\net10.0\Oracle.EntityFrameworkCore.dll
+C:\Users\helll\RiderProjects\CP Advanced Business Development with .NET\src\Biblioteca Fiap\Biblioteca WebAPI\bin\Debug\net10.0\Oracle.ManagedDataAccess.dll
+C:\Users\helll\RiderProjects\CP Advanced Business Development with .NET\src\Biblioteca Fiap\Biblioteca WebAPI\bin\Debug\net10.0\System.Configuration.ConfigurationManager.dll
+C:\Users\helll\RiderProjects\CP Advanced Business Development with .NET\src\Biblioteca Fiap\Biblioteca WebAPI\bin\Debug\net10.0\System.Diagnostics.PerformanceCounter.dll
+C:\Users\helll\RiderProjects\CP Advanced Business Development with .NET\src\Biblioteca Fiap\Biblioteca WebAPI\bin\Debug\net10.0\System.DirectoryServices.Protocols.dll
+C:\Users\helll\RiderProjects\CP Advanced Business Development with .NET\src\Biblioteca Fiap\Biblioteca WebAPI\bin\Debug\net10.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\helll\RiderProjects\CP Advanced Business Development with .NET\src\Biblioteca Fiap\Biblioteca WebAPI\bin\Debug\net10.0\runtimes\win\lib\net8.0\System.Diagnostics.PerformanceCounter.dll
+C:\Users\helll\RiderProjects\CP Advanced Business Development with .NET\src\Biblioteca Fiap\Biblioteca WebAPI\bin\Debug\net10.0\runtimes\linux\lib\net8.0\System.DirectoryServices.Protocols.dll
+C:\Users\helll\RiderProjects\CP Advanced Business Development with .NET\src\Biblioteca Fiap\Biblioteca WebAPI\bin\Debug\net10.0\runtimes\osx\lib\net8.0\System.DirectoryServices.Protocols.dll
+C:\Users\helll\RiderProjects\CP Advanced Business Development with .NET\src\Biblioteca Fiap\Biblioteca WebAPI\bin\Debug\net10.0\runtimes\win\lib\net8.0\System.DirectoryServices.Protocols.dll
+C:\Users\helll\RiderProjects\CP Advanced Business Development with .NET\src\Biblioteca Fiap\Biblioteca WebAPI\bin\Debug\net10.0\Biblioteca.Application.dll
+C:\Users\helll\RiderProjects\CP Advanced Business Development with .NET\src\Biblioteca Fiap\Biblioteca WebAPI\bin\Debug\net10.0\Biblioteca.Domain.dll
+C:\Users\helll\RiderProjects\CP Advanced Business Development with .NET\src\Biblioteca Fiap\Biblioteca WebAPI\bin\Debug\net10.0\Biblioteca.Infrastructure.dll
+C:\Users\helll\RiderProjects\CP Advanced Business Development with .NET\src\Biblioteca Fiap\Biblioteca WebAPI\bin\Debug\net10.0\Biblioteca.Infrastructure.pdb
+C:\Users\helll\RiderProjects\CP Advanced Business Development with .NET\src\Biblioteca Fiap\Biblioteca WebAPI\bin\Debug\net10.0\Biblioteca.Application.pdb
+C:\Users\helll\RiderProjects\CP Advanced Business Development with .NET\src\Biblioteca Fiap\Biblioteca WebAPI\bin\Debug\net10.0\Biblioteca.Domain.pdb
+C:\Users\helll\RiderProjects\CP Advanced Business Development with .NET\src\Biblioteca Fiap\Biblioteca WebAPI\obj\Debug\net10.0\Biblioteca WebAPI.csproj.AssemblyReference.cache
+C:\Users\helll\RiderProjects\CP Advanced Business Development with .NET\src\Biblioteca Fiap\Biblioteca WebAPI\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\helll\RiderProjects\CP Advanced Business Development with .NET\src\Biblioteca Fiap\Biblioteca WebAPI\obj\Debug\net10.0\Biblioteca WebAPI.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\helll\RiderProjects\CP Advanced Business Development with .NET\src\Biblioteca Fiap\Biblioteca WebAPI\obj\Debug\net10.0\Biblioteca WebAPI.AssemblyInfoInputs.cache
+C:\Users\helll\RiderProjects\CP Advanced Business Development with .NET\src\Biblioteca Fiap\Biblioteca WebAPI\obj\Debug\net10.0\Biblioteca WebAPI.AssemblyInfo.cs
+C:\Users\helll\RiderProjects\CP Advanced Business Development with .NET\src\Biblioteca Fiap\Biblioteca WebAPI\obj\Debug\net10.0\Biblioteca WebAPI.csproj.CoreCompileInputs.cache
+C:\Users\helll\RiderProjects\CP Advanced Business Development with .NET\src\Biblioteca Fiap\Biblioteca WebAPI\obj\Debug\net10.0\Biblioteca WebAPI.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\helll\RiderProjects\CP Advanced Business Development with .NET\src\Biblioteca Fiap\Biblioteca WebAPI\obj\Debug\net10.0\Biblioteca WebAPI.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\helll\RiderProjects\CP Advanced Business Development with .NET\src\Biblioteca Fiap\Biblioteca WebAPI\obj\Debug\net10.0\Biblioteca WebAPI.sourcelink.json
+C:\Users\helll\RiderProjects\CP Advanced Business Development with .NET\src\Biblioteca Fiap\Biblioteca WebAPI\obj\Debug\net10.0\rjimswa.dswa.cache.json
+C:\Users\helll\RiderProjects\CP Advanced Business Development with .NET\src\Biblioteca Fiap\Biblioteca WebAPI\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+C:\Users\helll\RiderProjects\CP Advanced Business Development with .NET\src\Biblioteca Fiap\Biblioteca WebAPI\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+C:\Users\helll\RiderProjects\CP Advanced Business Development with .NET\src\Biblioteca Fiap\Biblioteca WebAPI\obj\Debug\net10.0\scopedcss\bundle\Biblioteca WebAPI.styles.css
+C:\Users\helll\RiderProjects\CP Advanced Business Development with .NET\src\Biblioteca Fiap\Biblioteca WebAPI\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\helll\RiderProjects\CP Advanced Business Development with .NET\src\Biblioteca Fiap\Biblioteca WebAPI\obj\Debug\net10.0\staticwebassets.build.json.cache
+C:\Users\helll\RiderProjects\CP Advanced Business Development with .NET\src\Biblioteca Fiap\Biblioteca WebAPI\obj\Debug\net10.0\staticwebassets.development.json
+C:\Users\helll\RiderProjects\CP Advanced Business Development with .NET\src\Biblioteca Fiap\Biblioteca WebAPI\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+C:\Users\helll\RiderProjects\CP Advanced Business Development with .NET\src\Biblioteca Fiap\Biblioteca WebAPI\obj\Debug\net10.0\swae.build.ex.cache
+C:\Users\helll\RiderProjects\CP Advanced Business Development with .NET\src\Biblioteca Fiap\Biblioteca WebAPI\obj\Debug\net10.0\Bibliote.5A7491BC.Up2Date
+C:\Users\helll\RiderProjects\CP Advanced Business Development with .NET\src\Biblioteca Fiap\Biblioteca WebAPI\obj\Debug\net10.0\Biblioteca WebAPI.dll
+C:\Users\helll\RiderProjects\CP Advanced Business Development with .NET\src\Biblioteca Fiap\Biblioteca WebAPI\obj\Debug\net10.0\refint\Biblioteca WebAPI.dll
+C:\Users\helll\RiderProjects\CP Advanced Business Development with .NET\src\Biblioteca Fiap\Biblioteca WebAPI\obj\Debug\net10.0\Biblioteca WebAPI.pdb
+C:\Users\helll\RiderProjects\CP Advanced Business Development with .NET\src\Biblioteca Fiap\Biblioteca WebAPI\obj\Debug\net10.0\Biblioteca WebAPI.genruntimeconfig.cache
+C:\Users\helll\RiderProjects\CP Advanced Business Development with .NET\src\Biblioteca Fiap\Biblioteca WebAPI\obj\Debug\net10.0\ref\Biblioteca WebAPI.dll
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\bin\Debug\net10.0\appsettings.Development.json
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\bin\Debug\net10.0\appsettings.json
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\bin\Debug\net10.0\Biblioteca WebAPI.staticwebassets.endpoints.json
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\bin\Debug\net10.0\Biblioteca WebAPI.exe
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\bin\Debug\net10.0\Biblioteca WebAPI.deps.json
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\bin\Debug\net10.0\Biblioteca WebAPI.runtimeconfig.json
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\bin\Debug\net10.0\Biblioteca WebAPI.dll
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\bin\Debug\net10.0\Biblioteca WebAPI.pdb
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\bin\Debug\net10.0\Humanizer.dll
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\bin\Debug\net10.0\Microsoft.AspNetCore.OpenApi.dll
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\bin\Debug\net10.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\bin\Debug\net10.0\Microsoft.Build.Locator.dll
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\bin\Debug\net10.0\Microsoft.CodeAnalysis.dll
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.dll
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\bin\Debug\net10.0\Microsoft.CodeAnalysis.Workspaces.dll
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\bin\Debug\net10.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\bin\Debug\net10.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\bin\Debug\net10.0\Microsoft.Data.Sqlite.dll
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.dll
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Sqlite.dll
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\bin\Debug\net10.0\Microsoft.Extensions.DependencyModel.dll
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\bin\Debug\net10.0\Microsoft.OpenApi.dll
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\bin\Debug\net10.0\Mono.TextTemplating.dll
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\bin\Debug\net10.0\SQLitePCLRaw.batteries_v2.dll
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\bin\Debug\net10.0\SQLitePCLRaw.core.dll
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\bin\Debug\net10.0\SQLitePCLRaw.provider.e_sqlite3.dll
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\bin\Debug\net10.0\System.CodeDom.dll
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\bin\Debug\net10.0\System.Composition.AttributedModel.dll
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\bin\Debug\net10.0\System.Composition.Convention.dll
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\bin\Debug\net10.0\System.Composition.Hosting.dll
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\bin\Debug\net10.0\System.Composition.Runtime.dll
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\bin\Debug\net10.0\System.Composition.TypedParts.dll
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.resources.dll
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.resources.dll
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.resources.dll
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.resources.dll
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.resources.dll
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.resources.dll
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.resources.dll
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.resources.dll
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.resources.dll
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.resources.dll
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\bin\Debug\net10.0\runtimes\browser-wasm\nativeassets\net9.0\e_sqlite3.a
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\bin\Debug\net10.0\runtimes\linux-arm\native\libe_sqlite3.so
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\bin\Debug\net10.0\runtimes\linux-arm64\native\libe_sqlite3.so
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\bin\Debug\net10.0\runtimes\linux-armel\native\libe_sqlite3.so
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\bin\Debug\net10.0\runtimes\linux-mips64\native\libe_sqlite3.so
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\bin\Debug\net10.0\runtimes\linux-musl-arm\native\libe_sqlite3.so
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\bin\Debug\net10.0\runtimes\linux-musl-arm64\native\libe_sqlite3.so
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\bin\Debug\net10.0\runtimes\linux-musl-s390x\native\libe_sqlite3.so
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\bin\Debug\net10.0\runtimes\linux-musl-x64\native\libe_sqlite3.so
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\bin\Debug\net10.0\runtimes\linux-ppc64le\native\libe_sqlite3.so
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\bin\Debug\net10.0\runtimes\linux-s390x\native\libe_sqlite3.so
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\bin\Debug\net10.0\runtimes\linux-x64\native\libe_sqlite3.so
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\bin\Debug\net10.0\runtimes\linux-x86\native\libe_sqlite3.so
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\bin\Debug\net10.0\runtimes\maccatalyst-arm64\native\libe_sqlite3.dylib
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\bin\Debug\net10.0\runtimes\maccatalyst-x64\native\libe_sqlite3.dylib
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\bin\Debug\net10.0\runtimes\osx-arm64\native\libe_sqlite3.dylib
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\bin\Debug\net10.0\runtimes\osx-x64\native\libe_sqlite3.dylib
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\bin\Debug\net10.0\runtimes\win-arm\native\e_sqlite3.dll
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\bin\Debug\net10.0\runtimes\win-arm64\native\e_sqlite3.dll
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\bin\Debug\net10.0\runtimes\win-x64\native\e_sqlite3.dll
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\bin\Debug\net10.0\runtimes\win-x86\native\e_sqlite3.dll
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\bin\Debug\net10.0\Biblioteca.Application.dll
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\bin\Debug\net10.0\Biblioteca.Domain.dll
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\bin\Debug\net10.0\Biblioteca.Infrastructure.dll
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\bin\Debug\net10.0\Biblioteca.Application.pdb
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\bin\Debug\net10.0\Biblioteca.Infrastructure.pdb
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\bin\Debug\net10.0\Biblioteca.Domain.pdb
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\obj\Debug\net10.0\Biblioteca WebAPI.csproj.AssemblyReference.cache
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\obj\Debug\net10.0\rpswa.dswa.cache.json
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\obj\Debug\net10.0\Biblioteca WebAPI.GeneratedMSBuildEditorConfig.editorconfig
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\obj\Debug\net10.0\Biblioteca WebAPI.AssemblyInfoInputs.cache
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\obj\Debug\net10.0\Biblioteca WebAPI.AssemblyInfo.cs
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\obj\Debug\net10.0\Biblioteca WebAPI.csproj.CoreCompileInputs.cache
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\obj\Debug\net10.0\Biblioteca WebAPI.MvcApplicationPartsAssemblyInfo.cs
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\obj\Debug\net10.0\Biblioteca WebAPI.MvcApplicationPartsAssemblyInfo.cache
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\obj\Debug\net10.0\Biblioteca WebAPI.sourcelink.json
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\obj\Debug\net10.0\rjimswa.dswa.cache.json
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\obj\Debug\net10.0\scopedcss\bundle\Biblioteca WebAPI.styles.css
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\obj\Debug\net10.0\staticwebassets.build.json
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\obj\Debug\net10.0\staticwebassets.build.json.cache
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\obj\Debug\net10.0\staticwebassets.development.json
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\obj\Debug\net10.0\swae.build.ex.cache
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\obj\Debug\net10.0\Bibliote.5A7491BC.Up2Date
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\obj\Debug\net10.0\Biblioteca WebAPI.dll
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\obj\Debug\net10.0\refint\Biblioteca WebAPI.dll
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\obj\Debug\net10.0\Biblioteca WebAPI.pdb
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\obj\Debug\net10.0\Biblioteca WebAPI.genruntimeconfig.cache
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca WebAPI\obj\Debug\net10.0\ref\Biblioteca WebAPI.dll

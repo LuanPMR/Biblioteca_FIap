@@ -1,0 +1,16 @@
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Library.Application\bin\Debug\net10.0\Library.Application.deps.json
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Library.Application\bin\Debug\net10.0\Library.Application.dll
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Library.Application\bin\Debug\net10.0\Library.Application.pdb
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Library.Application\bin\Debug\net10.0\Library.Domain.dll
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Library.Application\bin\Debug\net10.0\Library.Domain.pdb
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Library.Application\obj\Debug\net10.0\Library.Application.csproj.AssemblyReference.cache
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Library.Application\obj\Debug\net10.0\Library.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Library.Application\obj\Debug\net10.0\Library.Application.AssemblyInfoInputs.cache
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Library.Application\obj\Debug\net10.0\Library.Application.AssemblyInfo.cs
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Library.Application\obj\Debug\net10.0\Library.Application.csproj.CoreCompileInputs.cache
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Library.Application\obj\Debug\net10.0\Library.Application.sourcelink.json
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Library.Application\obj\Debug\net10.0\Library..D137A66B.Up2Date
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Library.Application\obj\Debug\net10.0\Library.Application.dll
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Library.Application\obj\Debug\net10.0\refint\Library.Application.dll
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Library.Application\obj\Debug\net10.0\Library.Application.pdb
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Library.Application\obj\Debug\net10.0\ref\Library.Application.dll

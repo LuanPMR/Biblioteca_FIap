@@ -1,0 +1,53 @@
+C:\Users\helll\RiderProjects\Biblioteca Fiap\Biblioteca.Infrastructure\bin\Debug\net10.0\Biblioteca.Infrastructure.deps.json
+C:\Users\helll\RiderProjects\Biblioteca Fiap\Biblioteca.Infrastructure\bin\Debug\net10.0\Biblioteca.Infrastructure.dll
+C:\Users\helll\RiderProjects\Biblioteca Fiap\Biblioteca.Infrastructure\bin\Debug\net10.0\Biblioteca.Infrastructure.pdb
+C:\Users\helll\RiderProjects\Biblioteca Fiap\Biblioteca.Infrastructure\bin\Debug\net10.0\Biblioteca.Application.dll
+C:\Users\helll\RiderProjects\Biblioteca Fiap\Biblioteca.Infrastructure\bin\Debug\net10.0\Biblioteca.Domain.dll
+C:\Users\helll\RiderProjects\Biblioteca Fiap\Biblioteca.Infrastructure\bin\Debug\net10.0\Biblioteca.Application.pdb
+C:\Users\helll\RiderProjects\Biblioteca Fiap\Biblioteca.Infrastructure\bin\Debug\net10.0\Biblioteca.Domain.pdb
+C:\Users\helll\RiderProjects\Biblioteca Fiap\Biblioteca.Infrastructure\obj\Debug\net10.0\Biblioteca.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\helll\RiderProjects\Biblioteca Fiap\Biblioteca.Infrastructure\obj\Debug\net10.0\Biblioteca.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\helll\RiderProjects\Biblioteca Fiap\Biblioteca.Infrastructure\obj\Debug\net10.0\Biblioteca.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\helll\RiderProjects\Biblioteca Fiap\Biblioteca.Infrastructure\obj\Debug\net10.0\Biblioteca.Infrastructure.AssemblyInfo.cs
+C:\Users\helll\RiderProjects\Biblioteca Fiap\Biblioteca.Infrastructure\obj\Debug\net10.0\Biblioteca.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\helll\RiderProjects\Biblioteca Fiap\Biblioteca.Infrastructure\obj\Debug\net10.0\Bibliote.5A0B740B.Up2Date
+C:\Users\helll\RiderProjects\Biblioteca Fiap\Biblioteca.Infrastructure\obj\Debug\net10.0\Biblioteca.Infrastructure.dll
+C:\Users\helll\RiderProjects\Biblioteca Fiap\Biblioteca.Infrastructure\obj\Debug\net10.0\refint\Biblioteca.Infrastructure.dll
+C:\Users\helll\RiderProjects\Biblioteca Fiap\Biblioteca.Infrastructure\obj\Debug\net10.0\Biblioteca.Infrastructure.pdb
+C:\Users\helll\RiderProjects\Biblioteca Fiap\Biblioteca.Infrastructure\obj\Debug\net10.0\ref\Biblioteca.Infrastructure.dll
+C:\Users\helll\RiderProjects\CP Advanced Business Development with .NET\src\Biblioteca Fiap\Biblioteca.Infrastructure\bin\Debug\net10.0\Biblioteca.Infrastructure.deps.json
+C:\Users\helll\RiderProjects\CP Advanced Business Development with .NET\src\Biblioteca Fiap\Biblioteca.Infrastructure\bin\Debug\net10.0\Biblioteca.Infrastructure.dll
+C:\Users\helll\RiderProjects\CP Advanced Business Development with .NET\src\Biblioteca Fiap\Biblioteca.Infrastructure\bin\Debug\net10.0\Biblioteca.Infrastructure.pdb
+C:\Users\helll\RiderProjects\CP Advanced Business Development with .NET\src\Biblioteca Fiap\Biblioteca.Infrastructure\bin\Debug\net10.0\Biblioteca.Application.dll
+C:\Users\helll\RiderProjects\CP Advanced Business Development with .NET\src\Biblioteca Fiap\Biblioteca.Infrastructure\bin\Debug\net10.0\Biblioteca.Domain.dll
+C:\Users\helll\RiderProjects\CP Advanced Business Development with .NET\src\Biblioteca Fiap\Biblioteca.Infrastructure\bin\Debug\net10.0\Biblioteca.Application.pdb
+C:\Users\helll\RiderProjects\CP Advanced Business Development with .NET\src\Biblioteca Fiap\Biblioteca.Infrastructure\bin\Debug\net10.0\Biblioteca.Domain.pdb
+C:\Users\helll\RiderProjects\CP Advanced Business Development with .NET\src\Biblioteca Fiap\Biblioteca.Infrastructure\obj\Debug\net10.0\Biblioteca.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\helll\RiderProjects\CP Advanced Business Development with .NET\src\Biblioteca Fiap\Biblioteca.Infrastructure\obj\Debug\net10.0\Biblioteca.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\helll\RiderProjects\CP Advanced Business Development with .NET\src\Biblioteca Fiap\Biblioteca.Infrastructure\obj\Debug\net10.0\Biblioteca.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\helll\RiderProjects\CP Advanced Business Development with .NET\src\Biblioteca Fiap\Biblioteca.Infrastructure\obj\Debug\net10.0\Biblioteca.Infrastructure.AssemblyInfo.cs
+C:\Users\helll\RiderProjects\CP Advanced Business Development with .NET\src\Biblioteca Fiap\Biblioteca.Infrastructure\obj\Debug\net10.0\Biblioteca.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\helll\RiderProjects\CP Advanced Business Development with .NET\src\Biblioteca Fiap\Biblioteca.Infrastructure\obj\Debug\net10.0\Biblioteca.Infrastructure.sourcelink.json
+C:\Users\helll\RiderProjects\CP Advanced Business Development with .NET\src\Biblioteca Fiap\Biblioteca.Infrastructure\obj\Debug\net10.0\Bibliote.5A0B740B.Up2Date
+C:\Users\helll\RiderProjects\CP Advanced Business Development with .NET\src\Biblioteca Fiap\Biblioteca.Infrastructure\obj\Debug\net10.0\Biblioteca.Infrastructure.dll
+C:\Users\helll\RiderProjects\CP Advanced Business Development with .NET\src\Biblioteca Fiap\Biblioteca.Infrastructure\obj\Debug\net10.0\refint\Biblioteca.Infrastructure.dll
+C:\Users\helll\RiderProjects\CP Advanced Business Development with .NET\src\Biblioteca Fiap\Biblioteca.Infrastructure\obj\Debug\net10.0\Biblioteca.Infrastructure.pdb
+C:\Users\helll\RiderProjects\CP Advanced Business Development with .NET\src\Biblioteca Fiap\Biblioteca.Infrastructure\obj\Debug\net10.0\ref\Biblioteca.Infrastructure.dll
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca.Infrastructure\bin\Debug\net10.0\Biblioteca.Infrastructure.deps.json
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca.Infrastructure\bin\Debug\net10.0\Biblioteca.Infrastructure.dll
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca.Infrastructure\bin\Debug\net10.0\Biblioteca.Infrastructure.pdb
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca.Infrastructure\bin\Debug\net10.0\Biblioteca.Application.dll
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca.Infrastructure\bin\Debug\net10.0\Biblioteca.Domain.dll
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca.Infrastructure\bin\Debug\net10.0\Biblioteca.Domain.pdb
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca.Infrastructure\bin\Debug\net10.0\Biblioteca.Application.pdb
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca.Infrastructure\obj\Debug\net10.0\Biblioteca.Infrastructure.csproj.AssemblyReference.cache
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca.Infrastructure\obj\Debug\net10.0\Biblioteca.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca.Infrastructure\obj\Debug\net10.0\Biblioteca.Infrastructure.AssemblyInfoInputs.cache
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca.Infrastructure\obj\Debug\net10.0\Biblioteca.Infrastructure.AssemblyInfo.cs
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca.Infrastructure\obj\Debug\net10.0\Biblioteca.Infrastructure.csproj.CoreCompileInputs.cache
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca.Infrastructure\obj\Debug\net10.0\Biblioteca.Infrastructure.sourcelink.json
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca.Infrastructure\obj\Debug\net10.0\Bibliote.5A0B740B.Up2Date
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca.Infrastructure\obj\Debug\net10.0\Biblioteca.Infrastructure.dll
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca.Infrastructure\obj\Debug\net10.0\refint\Biblioteca.Infrastructure.dll
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca.Infrastructure\obj\Debug\net10.0\Biblioteca.Infrastructure.pdb
+D:\Dowloads\Arquivos\Fiap\.net\Biblioteca-Fiap\Biblioteca.Infrastructure\obj\Debug\net10.0\ref\Biblioteca.Infrastructure.dll
